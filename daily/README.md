@@ -1,0 +1,31 @@
+# One chapter a day
+
+One Day of the 100-day programme is improved each day, in order, starting with Day 1 on 28 December 2026.
+Day 100 is due on 6 April 2027 if no day is missed.
+
+## Each run
+
+1. Take the first Day below not marked done. Do one Day only.
+2. Read its lesson and drill in `wsop-phaseN-study.html`, and its entry in `wsop-100-day-plan.md`.
+3. Recalculate every number: combos, percentages, pot odds, break-even points, stack depths. Look up facts about
+   the Main Event or a player's hand. Leave out anything that can't be supported.
+4. Improve the lesson where it is thin, wrong or vague. Worked examples and tables beat more words. If it is
+   already good, fix only what needs it and say so. Pages stay in plain style with the existing headings and helpers.
+5. Improve the drill: one clearly best answer, believable wrong ones, and explanations that teach. Usually 8–10
+   questions. Gauntlet and exam days draw from other Days, so check those questions instead.
+6. Run `node daily/check.js <day> <folder>` and look at both screenshots.
+7. Update the log below, commit, push the working branch, and send the email.
+
+Never change `localStorage` keys or Day numbers: they hold saved progress.
+
+## Log
+
+| Day | Date | What changed |
+|---|---|---|
+| 1 | 2026-12-28 | Added 2026 bubble facts, a Day 1 stack-melt table, the equity cost of no re-entry, and a leak self-test. Corrected the claim that blinds barely matter early. Drill 8 → 10 questions. |
+
+## Noted for later Days
+
+- Day 2: the closing note says you needn't wait for antes to matter. The 2026 levels had an ante from Level 1.
+- Day 64: says the bubble is "around Level 17"; it burst in Day 4's opening level in 2026.
+- Days 52, 53 and 65: the 2026 final table was played 3–5 August, weeks after the field reached it.

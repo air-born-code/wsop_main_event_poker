@@ -31,7 +31,7 @@ Where cards or boards weren't preserved in the sources, hands carry a **◆ reco
 
 ## How to use
 
-Open `wsop-100-day-plan.html` in any browser — everything is self-contained, no server needed. The study halls are linked from the nav bar and from each phase header. Each study day has a lesson and a drill (8 questions, options shuffled every attempt); every 7th day is a consolidation gauntlet, every 20th a phase exam. Pass at 80%+, mastery at 90%+. Progress and best scores save in your browser's localStorage.
+Open `wsop-100-day-plan.html` in any browser — everything is self-contained, no server needed. The study halls are linked from the nav bar and from each phase header. Each study day has a lesson and a drill (8–10 questions, options shuffled every attempt); every 7th day is a consolidation gauntlet, every 20th a phase exam. Pass at 80%+, mastery at 90%+. Progress and best scores save in your browser's localStorage.
 
 ## Notes
 

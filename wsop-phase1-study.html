@@ -350,24 +350,51 @@ const L=[];
 L.push({d:1,t:"Orientation & leak audit",f:"m",obj:"Know the battlefield before you train for it: the structure, why a freezeout marathon is different, and where your game currently leaks.",
 body:`
 <h3>The battlefield</h3>
-<p>The Main Event template: <b>$10,000 freezeout, 60,000-chip starting stack, 120-minute levels, four starting flights</b>, roughly five levels per day early on. The money bubble doesn't arrive until <b>early Day 4, around Level 17</b>, with a min-cash near $15K. At Level 1 blinds (200 big blind) you sit ~300bb deep — deeper than almost any tournament you've played, for longer.</p>
+<p>The Main Event template: <b>$10,000 freezeout, 60,000-chip starting stack, 120-minute levels, four starting flights</b>, roughly five levels per day early on. The money bubble doesn't arrive until <b>early Day 4, around Level 16–17</b>, with a $15,000 min-cash. At Level 1 blinds (200 big blind) you sit 300bb deep — deeper than almost any tournament you've played.</p>
+<p><b>The 2026 bubble, for scale:</b> 1,389 players came back for Day 4 with 1,382 places paid. The bubble burst in the day's opening level, within a few hands, and only 533 players were left that night. Two lessons: have your bubble plan ready before you sit down on Day 4, and expect the all-ins to come fast once the money is locked. (The 2027 structure wasn't published when this was written; check the official sheet when it is.)</p>
+<h3>Your stack melts even if you never lose a pot</h3>
+<p>Here is an untouched 60,000 stack across Day 1, using the 2026 levels. "Fold cost" assumes 9-handed play at about 27 hands an hour, so roughly six orbits a level, with a big-blind ante equal to the big blind.</p>
+${T([
+["1","100 / 200","300bb","500","3,000"],
+["2","200 / 300","200bb","800","4,800"],
+["3","200 / 400","150bb","1,000","6,000"],
+["4","300 / 500","120bb","1,300","7,800"],
+["5","300 / 600","100bb","1,500","9,000"],
+["6 (Day 2)","400 / 800","75bb","2,000","—"]],
+["Level","Blinds","60,000 is","Cost per orbit","Fold cost, whole level"])}
+<p>Fold every hand on Day 1 and you give up about <b>30,600 chips — half your stack</b> — and start Day 2 near 37bb. So the truth sits between two bad instincts: no single hour forces you to gamble, but sitting still all day is not safe. Small, low-risk pots won in position are what pay the rent.</p>
 <h3>What "freezeout" changes</h3>
 <ul>
-<li><b>No re-entry.</b> Your tournament life has a premium attached from the first hand. Stack-off thresholds are tighter than in re-entry events — flipping for 300bb at Level 2 is a catastrophe, not a cooler.</li>
+<li><b>No re-entry.</b> Your tournament life has a premium attached from the first hand. Stack-off thresholds are tighter than in re-entry events — volunteering for a coin flip for 200bb at Level 2 gives away your edge over the field, because you can't buy it back.</li>
 <li><b>ICM compounds.</b> Survival pressure isn't just a bubble thing; it rises steadily across eight days.</li>
-<li><b>Patience is paid.</b> With 120-minute levels, there is no blind pressure excuse for weeks. Big early mistakes come from impatience, not lack of opportunity.</li>
+<li><b>Patience is paid.</b> With 120-minute levels, the blinds never force a bad stack-off on Day 1. Big early mistakes come from impatience, not lack of opportunity.</li>
 </ul>
+<p><b>Put a number on it.</b> If doubling up were worth exactly twice as much to you, an all-in would need 50% equity. Suppose your edge and the lost re-entry make a doubled stack worth only 1.9 times your current one: now you need 1 ÷ 1.9 = <b>52.6%</b>. At 1.8 times, it's <b>55.6%</b>. Nobody knows their exact figure, but the direction is certain: pass on the close ones for your whole stack, and keep attacking in the small pots where you aren't risking it.</p>
 <h3>The phase ratios</h3>
 <p>Memorize the survival/aggression curve: Day 1 <b>60/40</b> (exploit &amp; observe) · Day 2 <b>55/45</b> · Day 3 <b>50/50</b> · Day 4 bubble <b>75/25 covered, 35/65 covering</b> · Day 5 <b>45/55</b> re-acceleration · Day 6 <b>50/50</b> precision · Days 7–8 role-based ICM.</p>
 <h3>The leak audit</h3>
-<p>Write your Top-10 leak list today across four buckets: preflop, postflop, ICM, mental game. Be brutal. Every later day of this phase attacks one of these buckets — you'll rewrite the list on Day 20 and measure the difference.</p>
+<p>Write your Top-10 leak list today across four buckets: preflop, postflop, ICM, mental game. Be brutal. You'll rewrite the list on Day 20 and measure the difference.</p>
+<p>A useful leak is something you could catch on video. "I play too loose" can't be measured; "I call 3-bets out of position with KQo" can. If you're stuck, test yourself against these:</p>
+${T([
+["Preflop","Do I open or call a hand without knowing my answer to a 3-bet?","Days 2–5"],
+["Preflop","Do I limp behind weak limpers instead of raising to isolate?","Day 13"],
+["Postflop","Do I c-bet the flop with no plan for the turn?","Days 6–9"],
+["Postflop","Do I check back river hands that worse would have paid?","Day 10"],
+["Postflop","Do I call river bets out of curiosity, or fold out of fear?","Day 11"],
+["ICM","On a bubble, do I know who covers me before I look at my cards?","Days 41–44"],
+["Mental","After losing a big pot, do my next ten hands look different?","Day 68"],
+["Mental","Is my play worse in hour eight than in hour two?","Day 38"]],
+["Bucket","Ask yourself","Fixed on"])}
+<p>Write each leak in one line: <b>the spot · what I do · what it costs · how I'll check it</b>. Then rank all ten by cost × how often it happens, and circle the top three. Those three are your real syllabus.</p>
 ${NOTE("most of the Day 1 field has never played 300bb deep with 120-minute levels. They will either coast (blind-off nits) or splash (bored gamblers). Both are profitable — if you stay patient.")}`,
 quiz:[
 {q:"At Level 1 (big blind 200), your 60,000 starting stack is roughly how deep?",o:["100 big blinds","200 big blinds","300 big blinds","500 big blinds"],a:2,e:"60,000 / 200 = <b>300bb</b>. Nothing about normal MTT stack-off rules applies at this depth — implied odds and position dominate."},
-{q:"The Main Event is a freezeout. The single biggest strategic consequence:",o:["You must gamble early to build a stack","Tournament life carries a premium","Bluffing becomes useless","You should play fewer hands on every street"],a:1,e:"No re-entry means <b>your tournament life always has extra value</b>. You still play aggressively — but the marginal 250bb flip you'd take in a re-entry event is a disaster here."},
-{q:"When does the money bubble typically arrive?",o:["End of Day 1","Middle of Day 2","Early Day 4, around Level 17","At the final table"],a:2,e:"The structure sheet puts the bubble <b>early on Day 4 near Level 17</b>. Your ICM training in Phase III is aimed at exactly that moment."},
+{q:"The Main Event is a freezeout. The single biggest strategic consequence:",o:["You must gamble early to build a stack","Tournament life carries a premium","Bluffing becomes useless","You should play fewer hands on every street"],a:1,e:"No re-entry means <b>your tournament life always has extra value</b>. You still play aggressively — but the marginal 250bb flip you'd take in a re-entry event is one to pass here."},
+{q:"When does the money bubble typically arrive?",o:["End of Day 1","Middle of Day 2","Early Day 4, around Level 16–17","At the final table"],a:2,e:"The bubble lands <b>early on Day 4, around Level 16–17</b>; in 2026 it burst in the day's opening level. Your ICM training in Phase III is aimed at exactly that moment."},
 {q:"Day 1 survival/aggression ratio and mode:",o:["40/60 — attack while stacks are deep","60/40","75/25 — survive at all costs","50/50 — balanced from the start"],a:1,e:"<b>60/40, exploit &amp; observe</b>: tag every player in the first orbit, iso weak limpers, value-bet recreationals hard, and skip ego wars with regs at 300bb."},
-{q:"How long are the levels, and why does it matter?",o:["60 minutes — play fast","90 minutes — moderate urgency","120 minutes","Levels shorten every day"],a:2,e:"<b>120-minute levels</b> with five per day. The blinds essentially never force action early — impatience is a self-inflicted wound."},
+{q:"How long are the levels, and why does it matter?",o:["60 minutes — play fast","90 minutes — moderate urgency","120 minutes","Levels shorten every day"],a:2,e:"<b>120-minute levels</b> with five per day. No early level forces you to gamble — impatience is a self-inflicted wound."},
+{q:"You fold every single hand of Day 1 (five levels, about six orbits each). Roughly what is left of your 60,000?",o:["About 55,000 — the blinds are tiny","About 45,000","About 29,000","Under 10,000"],a:2,e:"Orbits cost 500, 800, 1,000, 1,300 and 1,500 across the five levels. Six of each is <b>30,600 chips</b>, leaving 29,400: about 37bb when Day 2 opens at 400/800. Patient is right; passive is expensive."},
+{q:"You judge that doubling your stack would make it worth 1.9 times its current value, not 2. What equity does an all-in for your whole stack need?",o:["47.4%","50%","52.6%","60%"],a:2,e:"Break-even is 1 ÷ 1.9 = <b>52.6%</b>. The extra 2.6 points is the price of having no re-entry — small, but enough to turn a true coin flip into a fold."},
 {q:"You're covered by the entire table on the Day 4 bubble. Target ratio?",o:["75/25","50/50","35/65","10/90"],a:0,e:"<b>75/25 survival mode</b> when covered: cut marginal opens, avoid domination traps, prefer low-variance lines."},
 {q:"Immediately after the bubble bursts (Day 5), the correct shift is:",o:["Tighten — protect the cash","45/55","Stay identical to bubble play","All-in every hand while others are relieved"],a:1,e:"The field relaxes incorrectly after cashing. <b>Re-accelerate to 45/55</b> and attack medium stacks that stop defending."},
 {q:"The point of today's Top-10 leak list is:",o:["Motivation — write goals you'd like to hit","A measurable baseline you'll rewrite on Day 20 to prove the phase worked","To share with other players for feedback","To pick which days of the plan to skip"],a:1,e:"The leak list is your <b>before photo</b>. Day 20's exam and rewrite measure whether Phase I actually moved the needle — process discipline, not vibes."}]});
