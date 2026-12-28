@@ -13,8 +13,13 @@ Day 100 is due on 6 April 2027 if no day is missed.
    already good, fix only what needs it and say so. Pages stay in plain style with the existing headings and helpers.
 5. Improve the drill: one clearly best answer, believable wrong ones, and explanations that teach. Usually 8–10
    questions. Gauntlet and exam days draw from other Days, so check those questions instead.
+   Look in `Hand history/youtube_hands_by_day.md`, if it exists, for hands matched to this Day. Check a hand's cards and
+   action at its sources before using it, link the video, and mark it as used in `Hand history/wsop_youtube_hands.csv`.
 6. Run `node daily/check.js <day> <folder>` and look at both screenshots.
 7. Update the log below, commit, push the working branch, and send the email.
+   The email opens with a link to the live site, https://wsop-main-event-poker.vercel.app, and to today's Day in the
+   Vercel preview of the branch. The preview address is the `environment_url` of the newest Preview deployment:
+   `gh api repos/air-born-code/wsop_main_event_poker/deployments`, then that deployment's `statuses`.
 
 Never change `localStorage` keys or Day numbers: they hold saved progress.
 
