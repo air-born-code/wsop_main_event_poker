@@ -14,7 +14,8 @@ Day 100 is due on 6 April 2027 if no day is missed.
 5. Improve the drill: one clearly best answer, believable wrong ones, and explanations that teach. Usually 8–10
    questions. Gauntlet and exam days draw from other Days, so check those questions instead.
    Look in `Hand history/youtube_hands_by_day.md`, if it exists, for hands matched to this Day. Check a hand's cards and
-   action at its sources before using it, link the video, and mark it as used in `Hand history/wsop_youtube_hands.csv`.
+   action at its sources before using it (nobody has watched the videos, so leave out hands whose clip is doubtful in
+   the notes), link the video, and mark it as used in `Hand history/wsop_youtube_hands.csv`.
 6. Run `node daily/check.js <day> <folder>` and look at both screenshots.
 7. Update the log below, commit, push the working branch, and send the email.
    The email opens with a link to the live site, https://wsop-main-event-poker.vercel.app, and to today's Day in the
