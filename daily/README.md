@@ -17,10 +17,13 @@ Day 100 is due on 6 April 2027 if no day is missed.
    action at its sources before using it (nobody has watched the videos, so leave out hands whose clip is doubtful in
    the notes), link the video, and mark it as used in `Hand history/wsop_youtube_hands.csv`.
 6. Run `node daily/check.js <day> <folder>` and look at both screenshots.
-7. Update the log below, commit, push the working branch, and send the email.
-   The email opens with a link to the live site, https://wsop-main-event-poker.vercel.app, and to today's Day in the
-   Vercel preview of the branch. The preview address is the `environment_url` of the newest Preview deployment:
-   `gh api repos/air-born-code/wsop_main_event_poker/deployments`, then that deployment's `statuses`.
+7. Update the log below, commit, and push the working branch. If the checks passed, publish: fast-forward `main` to the
+   branch and push it, never with force. Approved on 29 December 2026 for each finished chapter. If `main` has moved on,
+   merge it into the branch and check again first.
+8. Confirm the Production deployment for that commit succeeded
+   (`gh api repos/air-born-code/wsop_main_event_poker/deployments`, then its `statuses`).
+9. Send the email. It opens with links to https://wsop-main-event-poker.vercel.app and to today's Day on it, and says
+   whether publishing was confirmed.
 
 Never change `localStorage` keys or Day numbers: they hold saved progress.
 
