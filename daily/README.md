@@ -29,9 +29,9 @@ Never change `localStorage` keys or Day numbers: they hold saved progress.
 | Day | Date | What changed |
 |---|---|---|
 | 1 | 2026-12-28 | Added 2026 bubble facts, a Day 1 stack-melt table, the equity cost of no re-entry, and a leak self-test. Corrected the claim that blinds barely matter early. Drill 8 → 10 questions. |
+| 2 | 2026-12-29 | Recounted all ranges (correct). Rebuilt the answer to a 3-bet by seat: the old plan 4-bet hands LJ and HJ never open, and kept only 22% of button opens against a stated 45–50%. Added steal break-even maths and five live habits. Drill 8 → 11 questions. No matched hand yet. |
 
 ## Noted for later Days
 
-- Day 2: the closing note says you needn't wait for antes to matter. The 2026 levels had an ante from Level 1.
 - Day 64: says the bubble is "around Level 17"; it burst in Day 4's opening level in 2026.
 - Days 52, 53 and 65: the 2026 final table was played 3–5 August, weeks after the field reached it.

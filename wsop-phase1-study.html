@@ -403,7 +403,7 @@ quiz:[
 L.push({d:2,t:"RFI baselines: LJ / HJ / CO / BTN",f:"g",obj:"Own a position-by-position raise-first-in baseline for the deep early levels, and know your sizing before you sit down.",
 body:`
 <h3>The baseline ranges (100bb+, 9-handed live)</h3>
-<p>These are simplified live-deep defaults for a soft Main Event field. Learn them as tiers, not memorized grids — every hand you add or cut should have a reason (players behind, stack depths, table mood).</p>
+<p>These are simplified live-deep defaults for a soft Main Event field, and deliberately on the tight side up front. Learn them as tiers, not memorized grids — every hand you add or cut should have a reason (players behind, stack depths, table mood).</p>
 ${T([
 ["LJ (~11%)","55+, ATs+, KJs+, QJs, JTs, T9s, 98s, AJo+, KQo"],
 ["HJ (~15%)","44+, A9s+, KTs+, QTs+, J9s+, T9s, 98s, ATo+, KJo+"],
@@ -417,29 +417,56 @@ ${T([
 <li>Deep and live: <b>2.5x is the workhorse</b>. 2.2x is fine online-deep; 3x when the table calls everything and you want value-heavy pots.</li>
 <li>Add <b>+1bb per limper</b> in front (covered properly on Day 13).</li>
 <li>Keep your size consistent across your whole range — sizing tells are the cheapest leak to fix.</li></ul>
+<h3>The price of a steal</h3>
+<p>With a big-blind ante there are <b>2.5bb</b> in the middle before you act: 0.5 + 1 + 1. Open to 2.5bb and you risk 2.5 to win 2.5, so if everyone folds <b>half the time</b> the raise breaks even before you ever see a flop.</p>
+${T([
+["2.2x, big-blind ante","2.5bb","47%"],
+["2.5x, big-blind ante","2.5bb","<b>50%</b>"],
+["3x, big-blind ante","2.5bb","55%"],
+["2.5x, no ante","1.5bb","63%"]],
+["Your open","Already in the pot","Folds needed to break even"])}
+<p><b>At the table:</b> you're on the button, the small blind folds 85% of the time and the big blind folds 60%. Both fold 0.85 × 0.60 = <b>51%</b> of the time. Any two cards roughly break even on folds alone, and your real hands win extra after the flop. If the big blind folds only 35%, that drops to 30%: now cut the weakest offsuit hands and open for value.</p>
 <h3>What widens or tightens the baseline</h3>
 <ul>
 <li><b>Widen</b> when the blinds are tight-passive (they overfold) or when a weak player in the blinds pays off postflop.</li>
 <li><b>Tighten</b> when a competent aggressive reg is directly behind you, or when short stacks lurk ready to reshove.</li></ul>
 <h3>Range depth — combos, and the 3-bet answer</h3>
-<p>Percentages are combos, and you should feel the widths: <b>LJ ~11% ≈ 148 combos · HJ ~15% ≈ 194 · CO ~21% ≈ 282 · BTN ~38% ≈ 502</b> of the 1,326 dealable — the grids above count them for you. Every open you make must come with a pre-built answer to a 3-bet — deciding after the 3-bet arrives is deciding badly:</p>
+<p>Percentages are combos, and you should feel the widths: <b>LJ ~11% ≈ 148 combos · HJ ~15% ≈ 194 · CO ~21% ≈ 282 · BTN ~38% ≈ 502</b> of the 1,326 dealable — the grids above count them for you. Every open must come with a ready answer to a 3-bet, because deciding after it arrives is deciding badly. This is the plan when a blind 3-bets and <b>you have position</b>:</p>
 ${T([
-["4-bet","QQ+, AK — plus A5s–A4s as the occasional bluff against 3-bettors who fold too much. Sizing ~2.2–2.5x their 3-bet"],
-["Call in position","99–JJ, AQ, AJs, KQs, and suited connectors at depth — hands that flop nutted or dominate his continuing range"],
-["Call out of position","Much tighter: TT–JJ, AQs, the AK you didn't 4-bet. OOP flats bleed — prefer 4-bet-or-fold at the margins"],
-["Fold","The bottom third of every opening range: KQo and weak suited aces facing EP 3-bets, all the pretty connectors OOP"]],
-["Response","Baseline vs a competent 3-bettor (100bb+)"])}
-<p>Target: continue with roughly <b>45–50% of your opens</b> against a normal 3-bet. Fold much more and your opens become attackable; fold much less and you're paying off with dominated junk.</p>
-${NOTE("live fields under-defend their blinds massively against 2.5x. Late-position steals print from Day 1 — you don't need to wait for the antes to matter.")}`,
+["LJ","QQ+, AK","99–JJ, AQ, AJs, KQs","76 of 148 → <b>~51%</b>"],
+["HJ","QQ+, AK","99–JJ, AQ, ATs–AJs, KJs–KQs, QJs, JTs","92 of 194 → <b>~47%</b>"],
+["CO","QQ+, AK, A4s–A5s","77–JJ, AQ, ATs–AJs, KTs+, QTs+, JTs, T9s, 98s","128 of 282 → <b>~45%</b>"],
+["BTN","QQ+, AK, A4s–A5s","55–JJ, AJ–AQ, A8s–ATs, K9s+, KQo, Q9s+, J9s+, T8s+, 98s, 87s, 76s, 65s","200 of 502 → <b>~40%</b>"]],
+["You opened","4-bet","Call in position","You continue"])}
+<ul>
+<li><b>Tight opens defend more, wide opens defend less.</b> A lojack range is mostly good hands. A button range carries a lot of junk that was only ever there to steal.</li>
+<li><b>Why not fold more?</b> Say you open 2.5x and the big blind makes it 11. He puts in 10 more to win the 5 already there, so a bluff needs you to fold 10 ÷ 15 = <b>67%</b>. Continue with less than about a third and he profits with any two cards.</li>
+<li><b>A4s–A5s are bluffs, not value.</b> The ace makes AA and AK less likely, and they flop well when called. They start in the cutoff because the lojack and hijack don't open them. Drop them against players who never fold to a 4-bet.</li>
+<li><b>Out of position, tighten up.</b> If the 3-bet comes from behind you, keep TT–JJ, AQs and any AK you don't 4-bet as calls, and let most of the pretty suited hands go.</li>
+<li><b>Size:</b> 4-bet to about 2.2–2.5x his 3-bet.</li>
+</ul>
+<p>These are simplified plans, not solver output. Against someone who only 3-bets QQ+ and AK, fold far more than this. That describes plenty of live players.</p>
+<h3>Five live habits to watch for</h3>
+<ul>
+<li><b>Limping first in.</b> Note who does it and with what. Day 13 is about punishing it.</li>
+<li><b>Size that follows strength.</b> 2.5x with 87s, 4x with JJ. One showdown can tell you the code.</li>
+<li><b>Same range from every seat.</b> If he shows up with KTo from early position, call and value-bet him more.</li>
+<li><b>Open, then fold to every 3-bet.</b> 3-bet him lighter in position.</li>
+<li><b>Going quiet late in the level.</b> Tired or bored players stop defending blinds. That's when steals go through.</li>
+</ul>
+${NOTE("many live players give up their blinds too easily against 2.5x. In 2026 the big-blind ante was in play from Level 1, so late-position steals pay from the first orbit. Check who folds before you widen.")}`,
 quiz:[
-{q:"KQo folds to you in the lojack (LJ). Baseline play?",o:["Open","Fold — too weak this early","Limp to see a cheap flop","Open only if you're chip leader"],a:0,e:"<b>KQo is the bottom of the LJ offsuit tier</b> (AJo+, KQo). It plays fine 300bb deep with position likely behind."},
-{q:"A9s in the lojack, baseline?",o:["Open — any suited ace opens everywhere","Fold","3-bet if anyone limps","Open but only 2x"],a:1,e:"A9s is a <b>HJ open</b> in this baseline (LJ starts at ATs). Weak suited aces from early seats bleed chips into domination at 300bb."},
+{q:"KQo folds to you in the lojack (LJ). Baseline play?",o:["Open","Fold — too weak this early","Limp to see a cheap flop","Open only if you're chip leader"],a:0,e:"<b>KQo is the bottom of the LJ offsuit tier</b> (AJo+, KQo). It dominates the weaker broadways that call you. It's also one of the first hands to go when a tough player sits behind you."},
+{q:"A9s in the lojack, baseline?",o:["Open — any suited ace opens everywhere","Fold","3-bet if anyone limps","Open but only 2x"],a:1,e:"A9s is a <b>HJ open</b> in this baseline (LJ starts at ATs). With six players still to act, weaker suited aces run into bigger aces too often."},
 {q:"Pocket deuces in the hijack?",o:["Open — 22+ opens from HJ","Fold","Limp behind your baseline","Jam to end the hand"],a:1,e:"The baseline floor is <b>44+ from HJ; 22 and 33 enter in the CO</b>. Tiny pairs need cheap, in-position setmining conditions."},
 {q:"Your default open size deep and live in the Main Event:",o:["Min-raise always","~2.5x, consistent across your range","3.5–4x to protect your hand","Pot-size raise"],a:1,e:"<b>2.5x is the workhorse</b> deep-live. Go 3x on call-happy tables for value, and never vary size by hand strength."},
 {q:"J9s folds to you in the cutoff. Play?",o:["Fold — too speculative","Open","Limp","Open-jam"],a:1,e:"CO opens <b>J9s+ and a wide suited/broadway mix (~21% — blackjack)</b>. Suited one-gappers print with position on the blinds."},
 {q:"Which single factor most justifies widening your BTN opens beyond baseline?",o:["Your stack is big","The blinds are tight-passive and overfold","You haven't played a hand in an hour","You have a tight image"],a:1,e:"Range width tracks <b>who you're stealing from</b>. Overfolding blinds make every extra BTN combo profitable; sticky blinds do the opposite."},
 {q:"A tough aggressive reg sits directly on your left. Baseline adjustment?",o:["No change — never adapt to one player","Tighten your opens slightly, especially from LJ/HJ","Widen — dominate him with volume","Only open premiums all day"],a:1,e:"A 3-bet-happy reg with position taxes your marginal opens. <b>Trim the bottom tier</b> (KQo, A9s-type hands) rather than surrendering your whole strategy."},
-{q:"Why is a consistent open size across your whole range non-negotiable?",o:["It speeds up your decisions and keeps your rhythm steady under fatigue","Varying by hand strength is a sizing tell competent players read instantly","Dealers prefer it","It saves chips on your weak opens while the premiums earn more later"],a:1,e:"Live players who go bigger with premiums and smaller with steals are <b>broadcasting their range</b>. One size, every hand, every time."}]});
+{q:"Why is a consistent open size across your whole range non-negotiable?",o:["It speeds up your decisions and keeps your rhythm steady under fatigue","Varying by hand strength is a sizing tell competent players read instantly","Dealers prefer it","It saves chips on your weak opens while the premiums earn more later"],a:1,e:"Live players who go bigger with premiums and smaller with steals are <b>broadcasting their range</b>. One size, every hand, every time."},
+{q:"Blinds plus a big-blind ante put 2.5bb in the pot. You open the button to 2.5bb. How often must both blinds fold for the raise to break even on folds alone?",o:["33%","50%","63%","75%"],a:1,e:"You risk 2.5 to win 2.5, so 2.5 ÷ 5 = <b>50%</b>. Without the ante it would be 63%, which is why the ante makes stealing so much better."},
+{q:"You open the button with your full 38% range and the big blind 3-bets. About how much of that range should continue against a competent player?",o:["About 10% — only the premiums","About 20%","About 40%","About 75% — you have position"],a:2,e:"The plan continues with 200 of 502 combos, <b>about 40%</b>. His bluff to 11bb needs 67% folds, so continuing with under a third hands him a free profit. The bottom of a stealing range was never meant to call."},
+{q:"You open the lojack and face a 3-bet. Why isn't A5s your 4-bet bluff here?",o:["Suited aces can't be bluffs","You never opened it from this seat","It should always just call","A 4-bet bluff only works from the blinds"],a:1,e:"The LJ range starts at <b>ATs</b>, so A5s was already folded. Bluffs have to come from hands you actually hold; A4s–A5s join the plan from the cutoff."}]});
 
 /* ============ DAY 3 ============ */
 L.push({d:3,t:"RFI: early position & blind-vs-blind",f:"g",obj:"Early-position discipline that feels too tight, and a small-blind strategy you never have to improvise.",
