@@ -33,8 +33,12 @@ Never change `localStorage` keys or Day numbers: they hold saved progress.
 |---|---|---|
 | 1 | 2026-12-28 | Added 2026 bubble facts, a Day 1 stack-melt table, the equity cost of no re-entry, and a leak self-test. Corrected the claim that blinds barely matter early. Drill 8 → 10 questions. |
 | 2 | 2026-12-29 | Recounted all ranges (correct). Rebuilt the answer to a 3-bet by seat: the old plan 4-bet hands LJ and HJ never open, and kept only 22% of button opens against a stated 45–50%. Added steal break-even maths and five live habits. Drill 8 → 11 questions. No matched hand yet. |
+| 3 | 2026-12-30 | Big blind v small blind widened from 26% to 51% (text and grid): folding 74% let a 3x raise profit with any two cards. Added odds of a big hand behind you by seat, an early-position answer to a 3-bet, a small-blind limp option, and equities. Drill 8 → 11 questions. No matched hand yet. |
 
 ## Noted for later Days
 
+- Day 5: the big blind continues only ~26% against a 2.5x cutoff open. With a big-blind ante the call needs about 23%
+  equity, so check that range (text, grid and drill) the same way Day 3 was checked.
+- Table helper: the first column prints in capitals, so never put hands like K8o there.
 - Day 64: says the bubble is "around Level 17"; it burst in Day 4's opening level in 2026.
 - Days 52, 53 and 65: the 2026 final table was played 3–5 August, weeks after the field reached it.

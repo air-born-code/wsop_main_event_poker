@@ -476,21 +476,45 @@ body:`
 <ul>
 <li>Hands like A7o, KTo, Q9s are <b>burning money from EP</b> even though they "look playable."</li>
 <li>Domination is the killer at 300bb: weak aces and weak kings lose big pots, not blinds.</li></ul>
+<p><b>Why the seat matters so much.</b> This is roughly how often at least one player behind you wakes up with TT+ or AQ+:</p>
+${T([
+["UTG","8","<b>32%</b>"],["LJ","6","25%"],["CO","3","13%"],["BTN","2","9%"],["SB","1","5%"]],
+["You open from","Players behind","Someone has TT+ or AQ+"])}
+<p>Under the gun it happens about one time in three. On the button it's about one in eleven.</p>
+<p><b>When a player behind you 3-bets,</b> you'll be out of position. Keep it simple: 4-bet QQ+ and AK, call TT–JJ and AQs, fold the rest. That is 50 of your 130 combos, about <b>38%</b>. If he 3-bets to 8bb he needs you gone roughly 62% of the time to profit with a pure bluff, so this just about holds the line. Many live players 3-bet an early raise only with QQ+ and AK; against them, fold TT and AQs too.</p>
 <h3>Small blind: raise-or-fold (mostly)</h3>
 <p>When folded to you in the SB, default to <b>raise-or-fold at ~3x, about a third of hands (~35%)</b>: all pairs, most suited hands down to ~75s, broadways, A2o+, K9o+, Q9o+, JTo. Limp-mixing is playable deep, but raise-or-fold is far harder to punish and much easier to execute for eight days. <b>Remember it as threes all the way down: 3x the size, a third of the hands.</b></p>
+<p><b>The one upgrade worth learning: a limp for the passive big blind.</b> With a big-blind ante, completing costs 0.5bb to play for the 2.5bb already there, so you need only about 17% of the final pot to break even. Folding two-thirds of your hands gives that up. If the big blind rarely raises limps, also limp a middle group: K2s–K4s, Q4s–Q6s, J6s–J7s, T7s, 96s, K6o–K8o, Q8o, J9o, T9o, 98o. If he attacks limps, go back to raise-or-fold.</p>
 <h3>Defending the big blind vs the small blind</h3>
-<p>BvB you close the action with position. Vs a 3x SB open defend wide — <b>continue ~26%</b> (any pair, any suited ace, most suited/connected hands, decent offsuit broadways), 3-betting your best value plus A5s-type blocker hands and calling the rest.</p>
+<p>You close the action and you have position for the whole hand. Start with the price. He has raised to 3bb, so there are <b>5bb</b> in the middle: his 3, your 1, and the 1bb ante. You call 2 to play for a pot of 7, so you need about <b>29% equity</b>.</p>
+<p>Now look at it from his side. He added 2.5bb to win the 2.5bb that was there. If you fold more than <b>half</b> the time, he profits by raising any two cards. So the baseline is to <b>continue with about half your hands (~51%)</b>:</p>
+${T([
+["3-bet for value","TT+, AQ+","62"],
+["3-bet as a bluff","A2s–A5s","16"],
+["Call","22–99, every other ace, any suited king or queen, J4s+, T6s+, 96s+, 85s+, 75s+, 64s+, 53s+, 43s, K6o+, Q8o+, J8o+, T8o+, 97o+, 87o","600"]],
+["Action","Hands","Combos"])}
+<p><b>Trust the price, not the look of the hand.</b> Dealt out to the river against his 35% raising range, your equity is roughly:</p>
+<p><b>K8o 41% · Q4s 39% · 86s 39% · T8o 38% · 43s 36% · 72o 30%</b></p>
+<p>Even 72o has the raw price. It's still a fold, because weak hands don't get to see every river: they get bet off their equity. Position and suits help you keep more of it, which is why 43s calls and 72o doesn't.</p>
+<ul>
+<li><b>He only raises strong hands?</b> Plenty of live small blinds limp the rest. Drop the offsuit bottom: K6o–K8o, Q8o, J8o, T8o, 97o, 87o.</li>
+<li><b>He raises every time?</b> Keep the calls and add more 3-bets.</li>
+<li><b>He limps?</b> Making it 4bb risks 3 more to win 3, so it needs to work half the time on its own.</li>
+</ul>
 <div class="rangelab" data-range="epsb"></div>
-${NOTE("live SBs love the open-limp. When a weak player limps SB into your BB, raise big with your whole playable range — you have position, initiative, and a capped opponent for the entire hand.")}`,
+${NOTE("live SBs love the open-limp. When a weak player limps SB into your BB, make it about 4bb with a wide range. You have position and the lead, and he usually has a weak hand. Ease off if you've seen him trap with a big one.")}`,
 quiz:[
 {q:"A7o under the gun. Baseline?",o:["Open — any ace is playable","Fold","Limp","Open 2x to keep it cheap"],a:1,e:"<b>Fold.</b> A7o from EP creates dominated, out-of-position pots. The hands that call you have you crushed; the rest fold."},
 {q:"KTo under the gun?",o:["Open — two broadways","Fold","Limp-call","Open and fold to any 3-bet"],a:1,e:"KTo looks pretty and plays terribly from EP: <b>dominated by every KJ+/AT+ that continues</b>. It doesn't enter the baseline until much later position."},
 {q:"AJo under the gun, 9-handed?",o:["Fold — too weak UTG","Open","Limp","Open only with fewer than 6 players behind"],a:1,e:"<b>AJo is the EP offsuit floor</b> in this baseline. Below it (ATo, KJo) you're bleeding into domination."},
 {q:"Folded to your small blind. Your default framework?",o:["Limp everything playable to keep pots small","Raise-or-fold ~35% at ~3x","Fold everything but premiums — you're out of position","Min-raise 100% of hands"],a:1,e:"<b>Raise-or-fold ~3x</b> is the disciplined default: hard to exploit, easy to execute tired. Limp-mixing invites the BB to attack you all night."},
 {q:"Why size SB opens bigger (3x) than other positions?",o:["Tradition","You'll play the whole hand out of position","SB hands are stronger","To look intimidating"],a:1,e:"You're OOP against the one player left. <b>A bigger size taxes the BB's position</b> and denies cheap, easy defends."},
-{q:"SB opens 3x, you're in the BB with 86s. Baseline?",o:["Fold — junk","Call","3-bet large","Call only if suited in spades"],a:1,e:"BvB you defend wide with position: <b>86s comfortably continues</b> vs 3x. You close action and play every street with the informational edge."},
-{q:"A weak-passive player open-limps the SB. You're BB with K9s. Best line?",o:["Check and see a free flop","Raise big","Fold — don't get involved","Min-raise to be polite"],a:1,e:"Free flops are fine, but <b>raising is printing</b>: limping SBs are capped and play fit-or-fold OOP. K9s is way ahead of that range."},
-{q:"Which is the main reason EP ranges must be tighter than LP ranges?",o:["EP hands get worse cards","More players behind = higher chance someone continues with a dominating range, often in position","The blinds are further away, so a steal has to travel through more seats","EP raises get less respect, so you need stronger hands to get paid off"],a:1,e:"With <b>eight players still to act</b>, marginal hands collide with stronger continuing ranges and play OOP postflop. Position is the whole game at 300bb."}]});
+{q:"SB opens 3x, you're in the BB with 86s. Baseline?",o:["Fold — junk","Call","3-bet large","Call only if suited in spades"],a:1,e:"BvB you defend wide with position: you need 29% and <b>86s has about 39%</b> against his raising range, plus position on every street."},
+{q:"A weak-passive player open-limps the SB. You're BB with K9s. Best line?",o:["Check and see a free flop","Raise big","Fold — don't get involved","Min-raise to be polite"],a:1,e:"Free flops are fine, but <b>raising is printing</b>: most limping small blinds are weak and play fit-or-fold out of position. At 4bb you risk 3 to win 3, and K9s plays well when he calls."},
+{q:"Which is the main reason EP ranges must be tighter than LP ranges?",o:["EP hands get worse cards","More players behind = higher chance someone continues with a dominating range, often in position","The blinds are further away, so a steal has to travel through more seats","EP raises get less respect, so you need stronger hands to get paid off"],a:1,e:"With <b>eight players still to act</b>, marginal hands collide with stronger continuing ranges and play OOP postflop. Someone holds TT+ or AQ+ behind you about 32% of the time under the gun, against 9% on the button."},
+{q:"The small blind raises to 3bb with a big-blind ante in play. In the big blind, about how many hands should you continue with as a baseline?",o:["About 25%","About 35%","About half","About 80%"],a:2,e:"He risks 2.5bb to win 2.5bb. Fold more than <b>half</b> the time and any two cards make him money. Folding three-quarters feels disciplined, but it pays him every orbit."},
+{q:"Same spot: you have T8o in the big blind facing 3bb. What equity do you need to call, and what do you do?",o:["40% — fold","About 29% — call","About 29% — fold, it's offsuit","50% — 3-bet or fold"],a:1,e:"Call 2 to play for a pot of 7: 2 ÷ 7 = <b>29%</b>. T8o has about 38% against a 35% raising range. The gap covers the equity you'll lose by getting bet off some hands. If he only raises premiums, this becomes a fold."},
+{q:"You open UTG, the cutoff 3-bets to 8bb, and he's a competent, active player. You hold AJo. Best play?",o:["Call — AJo is too strong to fold","4-bet as a bluff","Fold","Call, then fold any flop without an ace"],a:2,e:"<b>Fold.</b> Out of position the plan is QQ+ and AK to 4-bet, TT–JJ and AQs to call. AJo is good enough to open, but it's often behind a bigger ace when a 3-bet arrives."}]});
 
 /* ============ DAY 4 ============ */
 L.push({d:4,t:"3-bet architecture",f:"g",obj:"Build linear and polarized 3-bet ranges you can deploy on purpose — with sizes, blocker logic, and a plan for when the 3-bet comes back at you.",
@@ -1585,10 +1609,10 @@ epsb:{title:"Early position & blind-vs-blind",sub:"The Day 3 seats: discipline u
   layers:[{name:"Open 2.5x",cls:"a1",spec:["66+","ATs+","KQs","QJs","JTs","AJo+","KQo"]}]},
  {label:"SB RFI",desc:"Folded to you: raise-or-fold at ~3x. Hard to exploit, easy to execute tired.",
   layers:[{name:"Raise 3x",cls:"a1",spec:["22+","A2s+","K5s+","Q7s+","J8s+","T8s+","97s+","86s+","75s+","65s","54s","A2o+","K9o+","Q9o+","JTo"]}]},
- {label:"BB vs SB",desc:"Vs a 3x SB open — you close the action with position for the whole hand.",
+ {label:"BB vs SB",desc:"Vs a 3x SB open with a big-blind ante — fold more than half and he profits with any two cards.",
   layers:[{name:"3-bet value",cls:"a1",spec:["TT+","AQ+"]},
           {name:"3-bet bluff",cls:"a2",spec:["A5s-A2s"]},
-          {name:"Call",cls:"a3",spec:["22-99","A2s+","K7s+","Q8s+","J8s+","T7s+","97s+","86s+","75s+","65s","54s","ATo+","KTo+","QTo+","JTo"]}]}]},
+          {name:"Call",cls:"a3",spec:["22-99","A2s+","K2s+","Q2s+","J4s+","T6s+","96s+","85s+","75s+","64s+","53s+","43s","A2o+","K6o+","Q8o+","J8o+","T8o+","97o+","87o"]}]}]},
 threebet:{title:"3-bet constructions",sub:"The Day 4 shapes with every combo painted — value:bluff in ratio",tabs:[
  {label:"BTN vs CO",desc:"Polarized, ~3x in position: 38 value combos + 24 blocker bluffs ≈ 3:2.",
   layers:[{name:"3-bet value",cls:"a1",spec:["QQ+","AK","AQs"]},
