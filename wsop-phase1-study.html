@@ -521,39 +521,60 @@ L.push({d:4,t:"3-bet architecture",f:"g",obj:"Build linear and polarized 3-bet r
 body:`
 <h3>Two shapes, two jobs</h3>
 ${T([
-["Linear (merged)","Value-heavy, no air: QQ+/AK core plus TT-JJ, AQ, AJs, KQs as you widen","Vs weak opens and players who call 3-bets too much — every hand dominates their continue range"],
+["Linear (merged)","Value-heavy, no air: QQ+/AK core plus TT-JJ, AQ, AJs, KQs as you widen","Vs weak opens and players who call 3-bets too much — your hands beat most of what they call with"],
 ["Polarized","Premiums plus bluffs that block: QQ+/AK core plus A5s–A2s, K5s-type wheel/blocker hands","Vs competent openers who fold correctly — your bluffs profit from folds, your value from action"]],
 ["Shape","Construction","When"])}
 <h3>Sizing</h3>
 <ul>
-<li>In position: <b>~3x the open</b>. Out of position: <b>~4x</b>. Deep-live vs sticky players: go bigger, not smaller.</li>
+<li>In position: <b>~3x the open</b> (2.5bb becomes 7.5bb). Out of position: <b>~4x</b> (10bb). Add about one open-size for each caller in between. Deep-live vs sticky players: go bigger, not smaller.</li>
 <li>Same size with value and bluffs. Always.</li></ul>
 <h3>Why A5s is the perfect bluff 3-bet</h3>
-<p>It <b>blocks AA and AK</b> (villain continues less often), plays well when called (nut flush draws, wheel straights), and unblocks the junk villain folds. That blocker logic — not "it felt like a good spot" — is how you choose every bluff combo.</p>
+<p>It <b>blocks AA and AK</b>. QQ+ and AK is normally 34 combos; with an ace in your hand it's 27, so he has a hand that wants to 4-bet about a fifth less often. It also plays well when called: nut flush draws, wheel straights, and about 42% equity against a sensible cutoff calling range. That blocker logic — not "it felt like a good spot" — is how you choose every bluff combo.</p>
 <h3>When the 3-bet comes back at you</h3>
 <ul>
 <li>Facing a 3-bet after you open: continue with a mix of calls (IP, playable hands) and 4-bets (<b>~2.2–2.5x the 3-bet</b>). Deep, flatting IP with suited broadways and pairs gains value.</li>
-<li>AQo vs a tight player's 3-bet is a <b>disciplined fold</b> — you're crushed by their value and dominated by their AK.</li>
-<li>Never cold-call 3-bets with offsuit broadways (KQo, AJo) — dominated, capped, and OOP half the time.</li></ul>
+<li>AQo vs a tight player's 3-bet is a <b>disciplined fold</b>. Against TT+ and AK it has about 31% equity; against QQ+ and AK, about 25%. You'd be out of position with a hand that makes second-best pairs.</li>
+<li>Never cold-call 3-bets with offsuit broadways (KQo, AJo) — dominated, capped, and OOP half the time.</li>
+<li>The full continue plan for each seat you open from is on Day 2.</li></ul>
+<h3>When you 3-bet and get 4-bet</h3>
+<p>Decide this before you 3-bet, too. Say you made it 7.5bb with the button range below and the cutoff 4-bets to 18bb:</p>
+<ul>
+<li><b>Fold every bluff, and AQs.</b> They've done their job.</li>
+<li><b>Continue with QQ+ and AK.</b> That's 34 of your 62 combos, or 55%, so he can't profit by 4-betting any two cards: he needs you to fold about 55%, and you fold 45%.</li>
+<li><b>At around 100bb,</b> getting all-in with those hands is normal against an active player. <b>At 200bb and more,</b> call with QQ and AK instead. The money that goes in for 200bb is mostly AA and KK.</li>
+<li><b>Against a player who has 4-bet once all day,</b> fold AK and QQ too. It costs you 7.5bb, not your tournament.</li></ul>
 <h3>Range depth — exact constructions with combo counts</h3>
 ${T([
-["BTN vs CO open (polar)","Value QQ+, AK, AQs (38 combos) + bluffs A5s–A2s, K6s–K5s (24) → ~62 combos ≈ 4.7%, value:bluff ≈ 3:2"],
-["BB vs BTN steal (polar)","Value TT+, AQ+ (62) + bluffs A5s–A2s, K9s–K6s, Q9s, J9s, T8s (~44) → ~8% — wider both sides, because his steal range is 40%+"],
-["Vs a weak open / limp-heavy caller (linear)","TT+, AQ+, AJs, KQs, widening toward 88 and ATs as he calls more — zero bluff combos; every hand dominates his continues"]],
+["v EP open","Polar, tiny. Value QQ+, AK (34 combos) + bluffs A5s–A4s (8) → 42 combos ≈ 3.2%. His range is strong, so TT, JJ and AQs mostly call"],
+["BTN v CO","Polar. Value QQ+, AK, AQs (38 combos) + bluffs A5s–A2s, K6s–K5s (24) → ~62 combos ≈ 4.7%, value:bluff ≈ 3:2"],
+["BB v BTN","Polar. Value TT+, AQ+ (62) + bluffs A5s–A2s, K9s–K6s, Q9s, J9s, T8s (~44) → ~8% — wider both sides, because his steal range is 40%+"],
+["v caller","Linear, against a weak opener who calls too much. TT+, AQ+, AJs, KQs, widening toward 88 and ATs as he calls more — zero bluff combos; you want the call"]],
 ["Spot","Construction"])}
 <div class="rangelab" data-range="threebet"></div>
-<p><b>How to remember the shapes:</b> polar in position is a <b>5% weapon at 3:2</b> (three value for every two bluffs); vs a steal it <b>doubles to 8%</b>, wider on both ends; linear <b>never bluffs</b> — if he calls too much, every combo you add must dominate his calls.</p>
-<p>The math behind the shape: a naked 3-bet bluff at 3x needs roughly <b>60–65% immediate folds</b> to auto-profit. Nobody honest gives you that — which is why bluff combos carry blockers (fewer continues) and playability (rescue when called) instead of standing alone. When you widen a polar range, widen <b>both ends in ratio</b>; adding only bluffs is how 3-bet ranges rot.</p>
-${NOTE("most live Main Event players under-3-bet dramatically and their 3-bets are honest (TT+/AK). Until proven otherwise: fold more vs live 3-bets, and 3-bet them more — they fold or play fit-or-fold when called.")}`,
+<p><b>How to remember the shapes:</b> polar in position is a <b>5% weapon at 3:2</b> (three value for every two bluffs); vs a steal it <b>doubles to 8%</b>, wider on both ends; linear <b>never bluffs</b> — if he calls too much, every combo you add must be ahead of his calls.</p>
+<h3>Does a bluff 3-bet make money? Run the numbers</h3>
+<p>The cutoff opens 2.5bb and you make it 7.5bb on the button. With the blinds and big-blind ante there's 5bb to win, so on folds alone you need 7.5 ÷ 12.5 = <b>60%</b>. From the big blind, making it 10bb, it's 9 ÷ 14 = <b>64%</b>. A sound opponent doesn't fold that often.</p>
+<p>But you don't need folds alone. Take the Day 2 cutoff plan, and assume the blinds fold:</p>
+${T([
+["Folds","55%","+5bb"],
+["4-bets, you fold","15%","−7.5bb"],
+["Calls","30%","you play a 17.5bb pot in position"]],
+["The cutoff","How often","Result for your bluff"])}
+<p>The first two lines add up to +1.6bb. So when he calls, you only have to win back about <b>13% of the pot</b> on average to break even. A5s does that comfortably. That's why the bluffs are suited hands with a blocker, and not any two cards you felt like raising.</p>
+<p><b>Then change one number.</b> If he never folds, the first line vanishes and every bluff loses: go linear. If he folds 70%, almost any 3-bet wins and you should add more. When you widen a polar range against a normal opponent, add value and bluffs together.</p>
+${NOTE("most live Main Event players under-3-bet dramatically and their 3-bets are honest (TT+/AK). Until proven otherwise: fold more against live 3-bets. Then watch how each player handles yours: 3-bet the ones who fold, and use the linear range on the ones who call.")}`,
 quiz:[
-{q:"You want to 3-bet a weak player who calls 3-bets with any broadway or pair. Which shape?",o:["Polarized — premiums plus A2s-A5s bluffs","Linear","Bluff-only — he never has it","Never 3-bet a weak player"],a:1,e:"<b>Linear.</b> Against a station, bluff 3-bets torch money but AJs/KQs/TT become huge value — every hand in a linear range dominates what he calls with."},
+{q:"You want to 3-bet a weak player who calls 3-bets with any broadway or pair. Which shape?",o:["Polarized — premiums plus A2s-A5s bluffs","Linear","Bluff-only — he never has it","Never 3-bet a weak player"],a:1,e:"<b>Linear.</b> Against a station, bluff 3-bets torch money but AJs/KQs/TT become huge value — the linear range is ahead of most hands he calls with."},
 {q:"Why is A5s the classic polarized 3-bet bluff?",o:["It plays well multiway and flops enough pairs to reach showdown","Blocks AA/AK, makes nut flushes and wheels when called, unblocks folds","It always wins unimproved","Its raw equity against a calling range beats KQs and JTs"],a:1,e:"<b>Blocker logic:</b> fewer AA/AK combos in villain's continue range, real playability when called. Every bluff combo you pick should have a reason like this."},
 {q:"Your 3-bet size in position over a 2.5bb open:",o:["~5bb (2x)","~7.5bb (3x)","~12bb (5x)","Always jam"],a:1,e:"<b>~3x IP, ~4x OOP.</b> Out of position you charge more because you'll play the hand at a positional disadvantage."},
-{q:"A tight 60-year-old reg 3-bets your LJ open. You hold AQo. Baseline?",o:["4-bet — AQ is premium","Call and play fit-or-fold","Fold","Jam"],a:2,e:"Live population 3-bets are honest. Vs TT+/AK, <b>AQo is crushed or dominated</b> — the disciplined fold saves stacks that flatting bleeds."},
+{q:"A tight 60-year-old reg 3-bets your LJ open. You hold AQo. Baseline?",o:["4-bet — AQ is premium","Call and play fit-or-fold","Fold","Jam"],a:2,e:"Against TT+ and AK, <b>AQo has about 31% equity</b>, and only 25% if he's as tight as QQ+ and AK. Out of position you won't get to use all of it."},
 {q:"Standard 4-bet sizing over a 3-bet:",o:["~2.2–2.5x the 3-bet","Exactly double the pot","5x the 3-bet","Min-raise"],a:0,e:"<b>~2.2–2.5x the 3-bet</b> puts real pressure on while keeping your fold option affordable with bluffs. Deep-stacked, small 4-bets keep the tree navigable."},
-{q:"Second player cold-calls your view: you're in the SB with KQo facing a CO open and BTN call. Best default?",o:["Cold-call — two broadways at a great price, closing half the action","Squeeze or fold; cold-calling offsuit broadways OOP is the worst option","Always squeeze — the overcaller's capped range makes any two profitable","Always fold"],a:1,e:"KQo OOP multiway is a domination machine. <b>Squeeze it as a semi-bluff vs foldy players, or fold</b> — the flat is the one clearly losing line."},
+{q:"The cutoff opens and the button calls. You're in the small blind with KQo. Best default?",o:["Cold-call — two broadways at a great price, closing half the action","Squeeze or fold; cold-calling offsuit broadways OOP is the worst option","Always squeeze — the overcaller's capped range makes any two profitable","Always fold"],a:1,e:"KQo OOP multiway is a domination machine. <b>Squeeze it as a semi-bluff vs foldy players, or fold</b> — the flat is the one clearly losing line."},
 {q:"Against a competent opener who folds correctly to 3-bets, your bluff 3-bets should come from:",o:["Random low pairs","Suited blocker hands like A5s-A2s and K5s-type combos","Offsuit junk like J4o for balance","Middling hands like KJo"],a:1,e:"<b>Blocker hands</b> maximize fold equity (they block continues) and minimize disaster when called. Offsuit junk realizes nothing; middling hands prefer calling or folding."},
-{q:"You open, get 3-bet, and you're deep (250bb) in position with 77. Baseline?",o:["Fold — never call 3-bets with small pairs","Call","4-bet bluff","Jam"],a:1,e:"Deep and in position, <b>pairs and suited broadways flat 3-bets profitably</b>: implied odds vs an honest, strong, faceup range are enormous at 250bb."}]});
+{q:"You open, get 3-bet, and you're deep (250bb) in position with 77. Baseline?",o:["Fold — never call 3-bets with small pairs","Call","4-bet bluff","Jam"],a:1,e:"Deep and in position, <b>pairs and suited broadways flat 3-bets profitably</b>: implied odds vs an honest, strong, faceup range are enormous at 250bb. You flop a set about 12% of the time, so look for roughly 15 times the call behind: an 8.5bb call wants about 130bb."},
+{q:"The cutoff opens 2.5bb with a big-blind ante in play. You 3-bet to 7.5bb on the button. If you could win only when everyone folds, how often would they need to fold?",o:["40%","50%","60%","75%"],a:2,e:"You risk 7.5 to win 5: 7.5 ÷ 12.5 = <b>60%</b>. Most opponents fold less than that, so a good bluff also needs to win its share when called. A5s does; J4o mostly doesn't."},
+{q:"You 3-bet A4s to 7.5bb and a competent opponent 4-bets to 18bb. You're 120bb deep. Best play?",o:["Call — you have position and a suited ace","Fold","Jam — you block aces","Call, and fold if you miss the flop"],a:1,e:"<b>Fold.</b> The bluff has done its job. You keep QQ+ and AK, which is 55% of the range, so folding every bluff doesn't let him run you over."},
+{q:"A solid player opens under the gun. How should your 3-bet range compare with your range against a cutoff open?",o:["Wider — he won't expect it","The same","Much tighter: about 3%, built on QQ+ and AK","No 3-bets at all"],a:2,e:"His opening range is far stronger, so fewer of your hands are ahead of it. The baseline is <b>QQ+, AK and a few A4s–A5s bluffs</b>. TT, JJ and AQs mostly prefer to call."}]});
 
 /* ============ DAY 5 ============ */
 L.push({d:5,t:"Big blind defense",f:"m",obj:"Defend the big blind on math instead of mood — price, realization, and the live-field discounts.",

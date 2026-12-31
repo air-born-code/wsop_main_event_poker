@@ -34,6 +34,7 @@ Never change `localStorage` keys or Day numbers: they hold saved progress.
 | 1 | 2026-12-28 | Added 2026 bubble facts, a Day 1 stack-melt table, the equity cost of no re-entry, and a leak self-test. Corrected the claim that blinds barely matter early. Drill 8 → 10 questions. |
 | 2 | 2026-12-29 | Recounted all ranges (correct). Rebuilt the answer to a 3-bet by seat: the old plan 4-bet hands LJ and HJ never open, and kept only 22% of button opens against a stated 45–50%. Added steal break-even maths and five live habits. Drill 8 → 11 questions. No matched hand yet. |
 | 3 | 2026-12-30 | Big blind v small blind widened from 26% to 51% (text and grid): folding 74% let a 3x raise profit with any two cards. Added odds of a big hand behind you by seat, an early-position answer to a 3-bet, a small-blind limp option, and equities. Drill 8 → 11 questions. No matched hand yet. |
+| 4 | 2026-12-31 | Combo counts recounted (correct). Added what to do when 4-bet, a range against early opens, a worked bluff calculation, blocker counts and AQo equities. Drill 8 → 11 questions. YT-001 (Hellmuth v Chan) left out: betting and board could not be confirmed. |
 
 ## Noted for later Days
 
