@@ -35,11 +35,10 @@ Never change `localStorage` keys or Day numbers: they hold saved progress.
 | 2 | 2026-12-29 | Recounted all ranges (correct). Rebuilt the answer to a 3-bet by seat: the old plan 4-bet hands LJ and HJ never open, and kept only 22% of button opens against a stated 45–50%. Added steal break-even maths and five live habits. Drill 8 → 11 questions. No matched hand yet. |
 | 3 | 2026-12-30 | Big blind v small blind widened from 26% to 51% (text and grid): folding 74% let a 3x raise profit with any two cards. Added odds of a big hand behind you by seat, an early-position answer to a 3-bet, a small-blind limp option, and equities. Drill 8 → 11 questions. No matched hand yet. |
 | 4 | 2026-12-31 | Combo counts recounted (correct). Added what to do when 4-bet, a range against early opens, a worked bluff calculation, blocker counts and AQo equities. Drill 8 → 11 questions. YT-001 (Hellmuth v Chan) left out: betting and board could not be confirmed. |
+| 5 | 2027-01-01 | Big blind v cutoff widened from 26% to 40%, and separate early (17%) and button (50%) ranges added, in text and grid. Added price by raise size, the "how much equity must I keep" test, and adjustments for size, callers and short stacks. Drill 8 → 11 questions. Ranges are estimates, not solver output. No matched hand yet. |
 
 ## Noted for later Days
 
-- Day 5: the big blind continues only ~26% against a 2.5x cutoff open. With a big-blind ante the call needs about 23%
-  equity, so check that range (text, grid and drill) the same way Day 3 was checked.
 - Table helper: the first column prints in capitals, so never put hands like K8o there.
 - Day 64: says the bubble is "around Level 17"; it burst in Day 4's opening level in 2026.
 - Days 52, 53 and 65: the 2026 final table was played 3–5 August, weeks after the field reached it.

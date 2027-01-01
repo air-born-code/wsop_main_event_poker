@@ -580,36 +580,52 @@ quiz:[
 L.push({d:5,t:"Big blind defense",f:"m",obj:"Defend the big blind on math instead of mood — price, realization, and the live-field discounts.",
 body:`
 <h3>The price you're getting</h3>
-<p>Vs a 2.5x open with antes you typically need only <b>~25% raw equity</b> to continue — before accounting for position and realization. Example: blinds 400/800, BB ante 800; CO opens to 2,000. Pot = 2,000 + 400 + 800 + 800 = 4,000. You call 1,200 to win 5,200 → <b>~23%</b>.</p>
-<h3>But you don't realize all of it</h3>
-<p>Out of position with a capped range you realize <b>less than your raw equity</b> — weak offsuit hands (J3o, Q4o) realize terribly and remain folds despite the price. What defends well: <b>pairs, suited anything reasonable, connected cards, offsuit broadways</b>.</p>
+<p>Blinds 400/800 with an 800 big-blind ante. The cutoff opens to 2,000 and it folds to you. The pot is 2,000 + 400 + 800 + 800 = 4,000. You call 1,200 to play for 5,200, so you need 1,200 ÷ 5,200 = <b>23% equity</b>.</p>
 ${T([
-["vs min-raise","Defend very wide: ~55–60%+ — almost everything suited/connected plus most broadways"],
-["vs 2.5x","Wide: pairs, suited aces, K5s+, Q7s+, suited connectors/gappers, A8o+? no — A9o+, KTo+, QJo"],
-["vs 3x+ from a tight EP player","Tighten hard: pairs, good suited broadways, best suited aces; drop weak offsuit entirely"]],
-["Situation","BB defense baseline"])}
+["2x","18%"],["2.5x","<b>23%</b>"],["3x","27%"],["4x","32%"],["2.5x and one caller","17%"]],
+["He opens to","Equity you need to call"])}
+<h3>But you don't get to keep all of it</h3>
+<p>You're out of position, so you'll sometimes be bet off a hand that would have won. The useful question is: <b>how much of my equity do I have to keep?</b> Divide the price by your equity. Against the Day 2 cutoff range, at 2.5x:</p>
+<ul>
+<li><b>A9o has 46%.</b> You only need to keep half of it. Easy call.</li>
+<li><b>K9o has 39%.</b> Keep about 60%. Call.</li>
+<li><b>43s has 34%.</b> Keep about 70%. Close, but straights and flushes make it playable.</li>
+<li><b>J3o has 31%.</b> Keep about 75%, with a hand that rarely makes anything good. Fold.</li>
+</ul>
+<p>So the order is: pairs and suited hands first, then offsuit aces and broadways, then offsuit connectors. Offsuit rags come last, whatever the price.</p>
 <h3>3-betting from the BB</h3>
 <p>Vs late-position steals, 3-bet a <b>polarized</b> range: strong value (TT+, AQ+) plus blocker bluffs (A5s-A2s, K6s-type). Vs weak players who limp/call everything, shift linear and value-bet them relentlessly instead.</p>
-<h3>Range depth — the defend range vs CO 2.5x, written out (~26%)</h3>
+<h3>Range depth — three openers, three ranges</h3>
+<p>The price is the same against everyone at 2.5x. What changes is how strong he is. A9o has 54% equity against a button open, 46% against a cutoff and only 35% under the gun.</p>
 ${T([
-["3-bet value","TT+, AQ+ (62 combos)"],
-["3-bet bluff","A5s–A2s, K6s–K5s (24) — same polar logic as Day 4, discounted vs tight openers"],
-["Call","22–99 · A9s–A6s (plus the wheel aces you don't 3-bet) · K5s+ · Q8s+ · J8s+ · T7s+ · 97s+ · 86s+ · 75s+ · 64s, 54s · ATo+, KTo+, QTo+, JTo"],
-["Fold","Every offsuit hand below those thresholds — A9o-, K9o-, Q9o-, J9o- — plus the suited rags under K5s/Q8s. The price is there; the realization isn't"]],
-["Action","Range"])}
+["Early","QQ+, AK","A4s–A5s","22–JJ, other suited aces, KTs+, QTs+, J9s+, suited connectors down to 54s, AJo–AQo, KQo","226 → <b>~17%</b>"],
+["Cutoff","TT+, AQ+","A2s–A5s, K5s–K6s","22–99, other suited aces and kings, Q5s+, J7s+, T7s+, 96s+, 85s+, 75s+, 64s+, 53s+, 43s, A5o–AJo, K8o+, Q9o+, J9o+, T9o, 98o","530 → <b>~40%</b>"],
+["Button","TT+, AQ+","A2s–A5s, K6s–K9s, Q9s, J9s, T8s","The cutoff calls, plus Q3s+, J5s+, T6s+, 74s+, A2o–A4o, K6o+, Q8o+, J8o+, T8o+, 87o","662 → <b>~50%</b>"]],
+["He opens","3-bet value","3-bet bluff","Call","You continue"])}
 <div class="rangelab" data-range="bbdef"></div>
-<p><b>How to remember it — the quarter rule, twice:</b> vs a normal late open you continue with about <b>a quarter of your hands</b> (342 of 1,326), and about <b>a quarter of those continues go in as 3-bets</b> (86 of 342). Needing ~23–25% equity to call is the same quarter wearing a different hat.</p>
-<p>Two dials move this whole grid: <b>his position</b> (vs BTN add a tier everywhere; vs tight EP cut the bottom two tiers of calls and all bluff 3-bets) and <b>his size</b> (vs 2x add the offsuit broadway dregs; vs 3x+ suited-and-paired hands only). Suitedness is worth roughly two tiers of offsuit quality at this depth — A6s defends where A9o folds.</p>
-${NOTE("the live population folds the BB far too much against steals and then defends too wide against 3x value opens. Be the opposite: defend correctly vs steals, and give tight EP raisers their credit.")}`,
+<p><b>How to remember it:</b> early <b>17</b>, cutoff <b>40</b>, button <b>50</b>.</p>
+<p><b>Why not fold more?</b> A 2.5x open breaks even if everyone folds half the time. If the button and small blind both fold 80% of the time between them, a cutoff raiser profits with any two cards once you fold more than about 62%. Continuing with 40% keeps you just inside that line.</p>
+<h3>Turning the dials</h3>
+<ul>
+<li><b>His size.</b> Against 2x, add more offsuit hands. Against 3x, drop the weakest offsuit calls. Against 4x, keep pairs, good suited hands and strong broadways.</li>
+<li><b>His range.</b> These ranges assume he opens about what Day 2 says. Against someone who has raised twice in four hours, use the early-position range from any seat.</li>
+<li><b>A caller in between.</b> The price drops to 17%, but you now need to beat two players. Add small pairs and suited hands, not weak offsuit ones.</li>
+<li><b>Shorter stacks.</b> At about 25bb, one pair is worth more and small suited connectors less: there isn't enough behind to pay off a straight. Lean toward high cards and pairs. Jamming over opens is Day 46.</li>
+<li><b>Near the bubble.</b> All of this tightens when a mistake can cost you the tournament. That's Phase III.</li>
+</ul>
+${NOTE("many live players fold the big blind too much against steals, then call too wide against a tight player's 3x raise. Do the opposite: defend against steals, and believe the tight early raiser.")}`,
 quiz:[
 {q:"Blinds 400/800 (BB ante 800). CO opens to 2,000, folds to you in the BB. Your price to call?",o:["~15%","~23%","~33%","~40%"],a:1,e:"Pot = 2,000+400+800+800 = 4,000. Call 1,200 to win 5,200 → 1,200/5,200 ≈ <b>23%</b>. With antes, the BB is getting a massive price."},
-{q:"Despite that great price, J3o is still a fold because:",o:["It's unlucky","OOP with a capped range you realize far less than raw equity","The ante doesn't count for you","You should never call any open from the BB"],a:1,e:"<b>Realization.</b> J3o flops nothing playable, wins no big pots, and bleeds postflop. Price is necessary but not sufficient."},
+{q:"Despite that great price, J3o is still a fold because:",o:["It's unlucky","OOP with a capped range you realize far less than raw equity","The ante doesn't count for you","You should never call any open from the BB"],a:1,e:"<b>Realization.</b> J3o has about 31% against a cutoff range, so you'd have to keep three-quarters of it out of position. It makes too few good hands for that."},
 {q:"Which group defends the BB best?",o:["Offsuit junk with one high card (Q4o, J5o)","Pairs, suited/connected hands, offsuit broadways","Only premium pairs","Any two cards — the price demands it"],a:1,e:"<b>Playability decides:</b> pairs and suited/connected hands realize equity; offsuit rag hands don't, whatever the price."},
-{q:"Versus a min-raise from the BTN, your BB defense should be:",o:["The same as vs 2.5x","Very wide","Tighter — min-raises are traps","3-bet or fold only"],a:1,e:"Vs 2x with antes your price is absurd — <b>defend very wide</b>. Live min-raisers are rarely trapping; they're just passive."},
+{q:"Versus a min-raise from the BTN, your BB defense should be:",o:["The same as vs 2.5x","Very wide","Tighter — min-raises are traps","3-bet or fold only"],a:1,e:"At 2x you need only <b>18%</b>. Defend wider than the 50% you'd play against 2.5x, adding more offsuit hands."},
 {q:"A tight UTG player opens 3x. Your BB adjustment?",o:["Defend the same range as vs a BTN steal","Tighten sharply","Widen to punish his big size","Always 3-bet to find out where you are"],a:1,e:"Worse price × stronger range × playing OOP vs EP strength = <b>fold the marginal stuff</b>. Give honest live EP raises their credit."},
 {q:"Your BB 3-bet range vs a BTN steal should look like:",o:["Only QQ+","Polarized: strong value plus suited blocker bluffs (A5s-A2s)","Any two cards 10% of the time","Linear: every hand you'd call with"],a:1,e:"<b>Polar vs steals:</b> the value crushes his wide range, the blocker bluffs print folds. Calls absorb the middle."},
-{q:"The most common live-field BB mistake you can exploit as the raiser:",o:["Defending too wide vs steals","Folding the BB far too often vs late-position opens","3-betting too much","Check-raising every flop"],a:1,e:"Live players <b>massively overfold the BB</b> — which is exactly why your Day 2 late-position steal baseline prints."},
-{q:"You defend BB with 76s vs a CO open and flop a gutshot on K84r. Facing a 1/3-pot c-bet:",o:["Fold — no pair, no play","Call","Check-raise all-in","Call and fold every turn"],a:1,e:"Vs a small range-bet you continue with <b>gutshots, backdoors, and pairs</b> — folding here overfolds vs a bet designed to be cheap."}]});
+{q:"The most common live-field BB mistake you can exploit as the raiser:",o:["Defending too wide vs steals","Folding the BB far too often vs late-position opens","3-betting too much","Check-raising every flop"],a:1,e:"Many live players <b>fold the big blind too easily</b>, which is why the late-position opens on Day 2 work. Watch who does it before you widen."},
+{q:"You defend BB with 76s vs a CO open and flop a gutshot on K84r. Facing a 1/3-pot c-bet:",o:["Fold — no pair, no play","Call","Check-raise all-in","Call and fold every turn"],a:1,e:"Vs a small range-bet you continue with <b>gutshots, backdoors, and pairs</b> — folding here overfolds vs a bet designed to be cheap."},
+{q:"The cutoff opens 2.5x and it folds to you in the big blind with A9o. Baseline?",o:["Fold — it's dominated by better aces","Call","Jam","Fold, unless you're suited"],a:1,e:"<b>Call.</b> A9o has about 46% against a cutoff range and you need 23%. You only have to keep half of your equity. Better aces are a small part of what he opens."},
+{q:"Same hand, A9o, but the 2.5x open comes from a tight player under the gun. Now?",o:["Call — the price is the same","3-bet as a blocker bluff","Fold","Call, then bet any ace"],a:2,e:"<b>Fold.</b> The price hasn't changed, but his range has: A9o drops to about 35%, and when you hit your ace you're often behind a bigger one. Against early opens the offsuit aces stop at AJo."},
+{q:"The hijack opens 2.5x and the button calls. With a big-blind ante, about what equity do you need to call in the big blind?",o:["10%","17%","25%","33%"],a:1,e:"The pot is 2.5 + 2.5 + 0.5 + 1 + 1 = 7.5bb. You call 1.5 to play for 9: <b>17%</b>. Add small pairs and suited hands, which can make something strong enough to beat two players."}]});
 
 /* ============ DAY 6 ============ */
 L.push({d:6,t:"Flop c-bets: dry boards",f:"g",obj:"Small, frequent, and boring: run the range-bet playbook on the textures that belong to the raiser.",
@@ -1644,11 +1660,19 @@ threebet:{title:"3-bet constructions",sub:"The Day 4 shapes with every combo pai
  {label:"LINEAR",desc:"Vs weak opens and 3-bet-callers: value-heavy, zero air — every hand dominates his continues.",
   layers:[{name:"Core value",cls:"a1",spec:["TT+","AQ+","AJs","KQs"]},
           {name:"Widen as he calls more",cls:"a2",spec:["99-88","ATs"]}]}]},
-bbdef:{title:"BB defense vs CO 2.5x — the full map",sub:"~26% continue · price is necessary, realization decides · tap any cell",tabs:[
- {label:"THE MAP",desc:"Vs BTN add a tier everywhere; vs tight EP cut the bottom two call tiers and all bluff 3-bets. Suitedness ≈ two tiers of offsuit quality.",
+bbdef:{title:"Big blind defense — three openers",sub:"Against 2.5x with a big-blind ante · tap any cell",tabs:[
+ {label:"VS EARLY",desc:"Tight opener: pairs, suited hands and the best offsuit broadways. Weak offsuit aces go.",
+  layers:[{name:"3-bet value",cls:"a1",spec:["QQ+","AK"]},
+          {name:"3-bet bluff",cls:"a2",spec:["A5s-A4s"]},
+          {name:"Call",cls:"a3",spec:["22-JJ","AQs-A6s","A3s-A2s","KTs+","QTs+","J9s+","T9s","98s","87s","76s","65s","54s","AQo-AJo","KQo"]}]},
+ {label:"VS CUTOFF",desc:"Two in five hands. Offsuit aces down to A5o have plenty of equity at this price.",
   layers:[{name:"3-bet value",cls:"a1",spec:["TT+","AQ+"]},
           {name:"3-bet bluff",cls:"a2",spec:["A5s-A2s","K6s-K5s"]},
-          {name:"Call",cls:"a3",spec:["22-99","A9s-A6s","K5s+","Q8s+","J8s+","T7s+","97s+","86s+","75s+","64s","54s","ATo+","KTo+","QTo+","JTo"]}]}]},
+          {name:"Call",cls:"a3",spec:["22-99","AJs-A6s","K2s+","Q5s+","J7s+","T7s+","96s+","85s+","75s+","64s+","53s+","43s","AJo-A5o","K8o+","Q9o+","J9o+","T9o","98o"]}]},
+ {label:"VS BUTTON",desc:"Half your hands. He opens 38%, so most of his range is no better than yours.",
+  layers:[{name:"3-bet value",cls:"a1",spec:["TT+","AQ+"]},
+          {name:"3-bet bluff",cls:"a2",spec:["A5s-A2s","K9s-K6s","Q9s","J9s","T8s"]},
+          {name:"Call",cls:"a3",spec:["22-99","AJs-A6s","K2s+","Q3s+","J5s+","T6s+","96s+","85s+","74s+","64s+","53s+","43s","AJo-A2o","K6o+","Q8o+","J8o+","T8o+","98o","87o"]}]}]},
 iso:{title:"Iso-raises & squeezes",sub:"Day 1 bread and butter — width tracks his fold frequency",tabs:[
  {label:"VS LIMP-CALLER",desc:"Value-lean: dominate what he calls with. ~4bb + 1bb per limper, bigger vs sticky fields.",
   layers:[{name:"Iso-raise",cls:"a1",spec:["22+","ATs+","KJs+","QJs","JTs","ATo+","KQo"]}]},
