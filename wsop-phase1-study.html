@@ -631,27 +631,63 @@ quiz:[
 L.push({d:6,t:"Flop c-bets: dry boards",f:"g",obj:"Small, frequent, and boring: run the range-bet playbook on the textures that belong to the raiser.",
 body:`
 <h3>Whose board is it?</h3>
-<p>Dry, high boards — <b>A72r, K83r, Q52r</b> — smash the preflop raiser's range: you have all the AA/KK/AK/AQ, the caller has none of it. When you hold the <b>range advantage and the nut advantage</b>, you can bet your entire range small.</p>
+<p>Two questions decide your plan, before you look at your own cards:</p>
+<ul>
+<li><b>Range advantage:</b> whose whole range has more equity?</li>
+<li><b>Nut advantage:</b> who has more of the very big hands?</li></ul>
+<p>Here's the button's Day 2 opening range against the hands the big blind calls with on Day 5. A "big hand" is top pair with a ten kicker or better, and everything above that.</p>
+${T([
+["A-7-2","59%","17% v 9%","Yours. Bet small, nearly always"],
+["A-K-5","58%","16% v 8%","Yours. Bet small, nearly always"],
+["Q-5-2","56%","15% v 9%","Yours. Bet small, very often"],
+["K-7-7","55%","18% v 15%","Yours. Bet small, very often"],
+["K-8-3","51%","14% v 10%","Slightly yours. Bet small, often"],
+["J-7-3","54%","17% v 11%","Yours, but he has more draws. Mix in checks"],
+["7-6-5","49%","18% v 15%","Shared. Check much more (Day 8)"],
+["6-5-4","51%","16% v 15%","Shared. Check much more (Day 8)"]],
+["Flop","Your equity","Big hands, you v him","Plan"])}
+<p>All of these are rainbow flops. On the last two, he also has nearly twice as many of the very top hands (two pair, sets and straights) and more draws.</p>
+<p>Notice how modest the edges are: even on A-7-2 you're only 59–41 ahead. He holds plenty of weak aces, because he called with them. Your advantage is real, but it earns small bets, not big ones.</p>
+<p>Why does it exist? He would have 3-bet AA, KK, QQ, AK and AQ before the flop. You can still have all of them.</p>
 <h3>The small c-bet playbook (heads-up, in position)</h3>
 <ul>
-<li>Size: <b>25–33% pot</b>. Frequency: very high, close to range.</li>
-<li>Why small works: their folds don't care about your size, your bluffs risk the minimum, your value starts building the pot, and you deny equity to overcards/backdoors.</li>
-<li>With air like QJ on A72r — <b>bet</b>: you have backdoors and their K-high/Q-high folds now or gives up later.</li></ul>
+<li><b>Size:</b> 25–33% of the pot.</li>
+<li><b>Frequency:</b> very high on the boards marked yours.</li>
+<li><b>Same size with everything.</b> If you bet small with air and big with aces, attentive players will notice.</li></ul>
+<h3>Why small works</h3>
+${T([
+["1/4 pot","20%"],["1/3 pot","<b>25%</b>"],["1/2 pot","33%"],["3/4 pot","43%"],["Full pot","50%"]],
+["You bet","Folds a pure bluff needs"])}
+<p>On A-7-2 the big blind has a pair or better only <b>38%</b> of the time, and almost never a draw. If he continues with just those hands, he folds about 60%. Your 1/3-pot bet needed 25%.</p>
+<p>A 3/4-pot bet would fold out mostly the same hands and risk more than twice as much. To stop you he'd have to call with king-high and queen-high, and most players won't.</p>
+<h3>Then what? The turn plan</h3>
+<p>Most of the trouble with range-betting starts after the call. He now has a pair much more often, so slow down and sort your hand:</p>
+<ul>
+<li><b>Top pair with a good kicker or better:</b> bet again, and bigger. Around 60–75% of the pot.</li>
+<li><b>Medium pairs and weak top pairs:</b> usually check, and get to showdown cheaply.</li>
+<li><b>Air that picked up a draw:</b> a good hand to bet again.</li>
+<li><b>Air that picked up nothing:</b> give up. You risked a third of a pot.</li></ul>
 <h3>When you shouldn't autopilot</h3>
 <ul>
-<li><b>Facing a check-raise</b> with a no-equity hand vs a live player: fold and move on. Live check-raises on dry boards are painfully honest (sets, two pair, top-top).</li>
-<li><b>Multiway:</b> the range-bet dies. C-bet far tighter — real value and real draws (full treatment on Day 8/13).</li>
-<li>Medium showdown hands (88 on A72r) can check back once to control the pot and bluff-catch later.</li></ul>
-${NOTE("live callers overfold to flop c-bets of any size on A-high boards. The 1/3-pot bet is the cheapest, most reliable chip-printer in the game — until someone check-raises, at which point believe them.")}`,
+<li><b>You're check-raised with nothing.</b> Fold and move on. Most live check-raises on dry boards are real: sets, two pair, strong top pair.</li>
+<li><b>Two or more callers.</b> If each folds 60% of the time, both fold only 36%. Bet your good hands and real draws, and check the rest (Day 23).</li>
+<li><b>Medium hands such as 88 on A-7-2.</b> Checking is fine. 88 has about 62% equity, but few worse hands will call three streets.</li>
+<li><b>You're out of position,</b> or the caller had a strong range, such as a button call against your early open. Your edge shrinks. Check more.</li></ul>
+<h3>Your 30-flop drill</h3>
+<p>Deal yourself 30 flops. For each, say out loud: <b>whose range, whose big hands, what size, how often</b>. Give yourself ten seconds. Then check it against the table: high and disconnected is yours, low and connected is shared. Aim for 24 of 30.</p>
+${NOTE("many live players fold too often to a small bet on an ace-high flop. Keep making it until someone shows you they'll fight back. When a quiet player check-raises, believe them.")}`,
 quiz:[
-{q:"You open BTN, BB calls. Flop A72 rainbow. Your default strategy?",o:["Check back most hands — proceed carefully","Bet ~1/3 pot at very high frequency with your whole range","Bet 3/4 pot with top pair or better only","Bet big with air, small with value"],a:1,e:"A72r is a <b>range-bet board</b>: you own every strong ace and big pair, the caller owns none. Small and frequent extracts folds and value at minimum risk."},
-{q:"Why does the small size work on dry A-high boards?",o:["It looks weak, so worse hands call and your value gets an extra street","Folds are size-insensitive there, bluffs risk less, value starts the pot, equity gets denied","It balances the big sizes you use on wet boards, keeping your range hidden","Small bets can't be check-raised"],a:1,e:"Their K-high/Q-high/gutterless junk folds to 1/3 pot just as it would to 3/4 — <b>so pay the smaller price for the same result</b>."},
-{q:"Same spot, you hold QJo (complete air with backdoors). Best play?",o:["Check — never bluff without equity","Bet 1/3 pot","Bet pot to maximize folds","Give up"],a:1,e:"QJ has backdoor straights and overcard outs vs their pairs of 7s/2s... and their Q-high/K-high folds. <b>It's a standard part of the small-bet range.</b>"},
-{q:"You c-bet A72r with KQ and get check-raised by a 55-year-old recreational player. Baseline?",o:["Call — he's bluffing sometimes","Fold","Jam — maximum pressure","Call flop, fold turn always"],a:1,e:"Population check-raises on dry boards are <b>heavily value-weighted</b>. K-high with no draw continues against none of that range. Fold and print elsewhere."},
-{q:"Flop is 654 two-tone after you open HJ and the BB calls. C-bet strategy?",o:["Range-bet 1/3 like always","Check much more","Bet pot with everything","Fold preflop next time"],a:1,e:"Low connected boards hit the <b>caller's</b> 87s/65s/44-type range, not your broadway-heavy open. Check more, bet selectively — full treatment on Day 8."},
-{q:"You hold 88 on A72r heads-up in position. A reasonable alternative to betting is:",o:["Check back","Fold to any future bet","Bet pot for protection","Check with the intention of folding"],a:0,e:"88 gains little from folds (worse hands fold anyway) and hates a check-raise. <b>Checking back medium showdown value</b> keeps the pot honest-sized."},
-{q:"Three players see the flop A72r after your open. Your c-bet range:",o:["Identical to heads-up — range bet","Much tighter","Wider — more players means more folds","Never bet multiway"],a:1,e:"Each extra player multiplies the chance someone has connected. <b>Multiway c-bets are value-and-draws, not range-bets.</b>"},
-{q:"The core question that decides your c-bet plan on any flop:",o:["How much did I raise preflop?","Whose range does this texture favor","Am I feeling lucky?","How big is my hand right now?"],a:1,e:"<b>Range advantage and nut advantage</b> decide size and frequency before your actual hand does. That classification skill is tomorrow's speed drill."}]});
+{q:"You open BTN, BB calls. Flop A72 rainbow. Your default strategy?",o:["Check back most hands — proceed carefully","Bet ~1/3 pot at very high frequency with your whole range","Bet 3/4 pot with top pair or better only","Bet big with air, small with value"],a:1,e:"A72r is a <b>range-bet board</b>: you're about 59–41 ahead and have roughly twice as many big hands, because he'd have 3-bet AK, AQ and the big pairs. Small and frequent makes the most of that."},
+{q:"Why does the small size work on dry A-high boards?",o:["It looks weak, so worse hands call and your value gets an extra street","Folds are size-insensitive there, bluffs risk less, value starts the pot, equity gets denied","It balances the big sizes you use on wet boards, keeping your range hidden","Small bets can't be check-raised"],a:1,e:"Hands that missed fold to 1/3 pot much as they would to 3/4. <b>So pay the smaller price</b>: a 1/3-pot bluff needs 25% folds, a 3/4-pot bluff needs 43%."},
+{q:"Same spot, you hold QJo: no pair, no draw. Best play?",o:["Check — never bluff without equity","Bet 1/3 pot","Bet pot to maximize folds","Give up"],a:1,e:"The bet folds out king-high hands that are beating you, and a queen or jack can still beat a pair of sevens. <b>It's a standard part of the small-bet range.</b>"},
+{q:"You c-bet A72r with KQ. A recreational player who has barely raised all day check-raises. Baseline?",o:["Call — he's bluffing sometimes","Fold","Jam — maximum pressure","Call flop, fold turn always"],a:1,e:"From a quiet player this is <b>nearly always a real hand</b>. King-high with no draw can't continue. You lose a third of a pot."},
+{q:"Flop is 654 two-tone after you open HJ and the BB calls. C-bet strategy?",o:["Range-bet 1/3 like always","Check much more","Bet pot with everything","Fold preflop next time"],a:1,e:"Low connected boards suit the <b>caller's</b> small pairs and connectors. Even against a button open, he has about twice as many straights, sets and two pairs on 6-5-4, and more draws. Check more, bet selectively — full treatment on Day 8."},
+{q:"You hold 88 on A72r heads-up in position. A reasonable alternative to betting is:",o:["Check back","Fold to any future bet","Bet pot for protection","Check with the intention of folding"],a:0,e:"88 has about 62% equity, but better hands won't fold and few worse ones will keep calling. <b>Checking back medium showdown value</b> keeps the pot honest-sized."},
+{q:"Three players see the flop A72r after your open. Your c-bet range:",o:["Identical to heads-up — range bet","Much tighter","Wider — more players means more folds","Never bet multiway"],a:1,e:"If each opponent folds 60% of the time, both fold only 36%. <b>Multiway c-bets are value-and-draws, not range-bets.</b>"},
+{q:"The core question that decides your c-bet plan on any flop:",o:["How much did I raise preflop?","Whose range does this texture favor","Am I feeling lucky?","How big is my hand right now?"],a:1,e:"<b>Range advantage and nut advantage</b> decide size and frequency before your actual hand does. Practise it on 30 flops today."},
+{q:"You bet 1/3 pot as a pure bluff. How often must he fold for it to break even, if you never win when called?",o:["15%","25%","33%","50%"],a:1,e:"You risk 1 to win 3: 1 ÷ 4 = <b>25%</b>. On A-7-2 the big blind misses about 60% of the time, so a player who only calls with pairs and draws is folding far too much."},
+{q:"You c-bet 1/3 pot on A72r with QJo and get called. The turn is the 4 of a fourth suit. Default?",o:["Bet 3/4 pot — keep the pressure on","Bet 1/3 pot again","Check and give up","Jam"],a:2,e:"<b>Give up.</b> Your flop bet did its job against his misses. After calling he usually has a pair, and that turn gave you nothing. A king or ten that adds a straight draw would be a better card to bet again."},
+{q:"Which flop gives a button opener the biggest edge over the big blind's calling range?",o:["6-5-4 rainbow","K-8-3 rainbow","A-7-2 rainbow","J-7-3 rainbow"],a:2,e:"<b>A-7-2</b>, at about 59–41. K-8-3 looks just as good but is close to even, because the big blind calls with so many kings and eights. Bet it often, but don't assume he missed."}]});
 
 /* ============ DAY 7 — consolidation ============ */
 L.push({d:7,t:"Consolidation gauntlet I",f:"z",obj:"Twelve questions sampled from Days 1–6. No lesson today — the gauntlet plus a one-table sim and a written review. Long sleep tonight.",

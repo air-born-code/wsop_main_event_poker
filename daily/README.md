@@ -36,6 +36,7 @@ Never change `localStorage` keys or Day numbers: they hold saved progress.
 | 3 | 2026-12-30 | Big blind v small blind widened from 26% to 51% (text and grid): folding 74% let a 3x raise profit with any two cards. Added odds of a big hand behind you by seat, an early-position answer to a 3-bet, a small-blind limp option, and equities. Drill 8 → 11 questions. No matched hand yet. |
 | 4 | 2026-12-31 | Combo counts recounted (correct). Added what to do when 4-bet, a range against early opens, a worked bluff calculation, blocker counts and AQo equities. Drill 8 → 11 questions. YT-001 (Hellmuth v Chan) left out: betting and board could not be confirmed. |
 | 5 | 2027-01-01 | Big blind v cutoff widened from 26% to 40%, and separate early (17%) and button (50%) ranges added, in text and grid. Added price by raise size, the "how much equity must I keep" test, and adjustments for size, callers and short stacks. Drill 8 → 11 questions. Ranges are estimates, not solver output. No matched hand yet. |
+| 6 | 2027-01-02 | Board claims replaced with calculated equities and big-hand shares for 8 flops (K83r is only 51–49, not a board the raiser "smashes"). Added folds needed by bet size, a turn plan after being called, out-of-position advice and a 30-flop drill. Drill 8 → 11 questions. No matched hand yet. |
 
 ## Noted for later Days
 
